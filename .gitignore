@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+target/
+src-tauri/target/
+
+# macOS & OS files
+.DS_Store
+Thumbs.db
+
+# Logs & local environment
+*.log
+npm-debug.log*
+.env
+.env.local
